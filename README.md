@@ -9,10 +9,6 @@ actually use day to day: **Next.js, TypeScript, Tailwind CSS, and a
 shadcn/ui-style component set**, with a real Node.js API route doing the PDF
 parsing and matching, unit tests, and an optional AI-generated summary.
 
-## Live demo
-
-_Add your deployed Vercel URL here once deployed._
-
 ## How it works
 
 1. You upload a PDF resume and paste a job description.
